@@ -56,7 +56,7 @@ The research interests of the **C**lean **E**nergy **M**aterials **M**odeling **
 {:/comment}
 
 <!-- <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/SPIRIT-StackedLogoNEW-digital650.png" style="width: 635px; border-radius: 0;"> -->
-**Support from:**
+**Funding and Computational Resources:**
 <figure class="fifth">
   <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/logo-wtspirit.png" style="width: 130px">
   <img src="{{ site.url }}{{ site.baseurl }}/images/logopic/nsf.png" style="width: 130px">
